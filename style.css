@@ -1,0 +1,80 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: "Helvetica Neue", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator {
+  width: 300px;
+  background-color: #000;
+  border-radius: 40px;
+  padding: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+}
+
+.display input {
+  width: 100%;
+  height: 80px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2.5rem;
+  text-align: right;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button.operator {
+  background-color: #ff9f0a;
+  color: white;
+}
+
+button.zero {
+  grid-column: span 2;
+  border-radius: 30px;
+}
+
+button:nth-child(1),
+button:nth-child(2),
+button:nth-child(3) {
+  background-color: #a5a5a5;
+  color: black;
+}
+
+button:not(.operator):not(:nth-child(-n+3)) {
+  background-color: #333;
+  color: white;
+}
+
+#equal {
+  background-color: #ff9f0a;
+  color: white;
+}
